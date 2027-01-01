@@ -1,6 +1,6 @@
 services:
   mvn:
-    image: maven:3.10-eclipse-temurin-21-alpine
+    image: maven:3-eclipse-temurin-27-alpine
     volumes:
       - ./:/app
       - m2-data:/root/.m2
